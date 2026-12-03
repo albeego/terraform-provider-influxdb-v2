@@ -1,6 +1,6 @@
 module github.com/albeego/terraform-provider-influxdb-v2
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/hashicorp/terraform-plugin-framework v1.16.1
